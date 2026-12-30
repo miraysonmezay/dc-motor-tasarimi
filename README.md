@@ -1,20 +1,35 @@
 # Fırçalı DC Motor Tasarımı
 
-Sabit mıknatıslı, fırçalı bir DC motorun mekanik tasarımı. EEE306 dersi kapsamında SolidWorks 2025 ile modellendi.
+Sabit mıknatıslı, fırçalı bir DC motorun tasarımı ve üretilmiş hali. EEE306 dersi kapsamında SolidWorks 2025 ile modellendi.
 
-*Mechanical design of a brushed permanent-magnet DC motor, modelled in SolidWorks 2025 for the EEE306 course.*
+*Design and build of a brushed permanent-magnet DC motor, modelled in SolidWorks 2025 for the EEE306 course.*
 
-![Motor montajı](images/montaj.png)
+![Bitmiş motor, ahşap standı üzerinde](images/foto-motor.jpg)
 
-## Kesit görünümü
+## Rotor
+
+<p>
+  <img src="images/foto-rotor.jpg" alt="Rotor, sargılar ve komütatör" height="250">
+  <img src="images/foto-olcum.jpg" alt="Rotor paket boyunun kumpasla ölçülmesi, 33,98 mm" height="250">
+</p>
+
+Solda sargıları ve komütatörüyle rotor, sağda paket boyunun kumpasla ölçümü: 33,98 mm.
+
+## 3B model
+
+![Motor montajının 3B modeli](images/montaj.png)
+
+### Kesit görünümü
 
 ![Kesit görünümü](images/kesit.png)
 
-## Patlatılmış görünüm
+### Patlatılmış görünüm
 
 ![Patlatılmış görünüm](images/patlatilmis.png)
 
 ## Ölçüler
+
+Değerler 3B modelden alınmıştır.
 
 | Özellik | Değer |
 |---|---|
@@ -22,7 +37,7 @@ Sabit mıknatıslı, fırçalı bir DC motorun mekanik tasarımı. EEE306 dersi 
 | Gövde boyu | 118 mm |
 | Mil dahil toplam boy | 155,5 mm |
 | Rotor çapı | 42 mm |
-| Rotor paket boyu | 35 mm |
+| Rotor paket boyu | 34 mm |
 | Rotor oluk sayısı | 12 |
 | Mıknatıs | 14 adet, 40 × 10 × 5 mm |
 | Hava aralığı (en dar yerde) | 1 mm |
@@ -51,7 +66,7 @@ Sabit mıknatıslı, fırçalı bir DC motorun mekanik tasarımı. EEE306 dersi 
 
 - `STEP/`: parçalar ve [motor montajı](STEP/MOTOR%20MONTAJI.STEP). SolidWorks, Fusion 360, FreeCAD ve benzeri programlarla açılır.
 - `STL/`: tarayıcıda 3B incelemek için [montaj](STL/MOTOR%20MONTAJI.stl) ve [patlatılmış görünüm](STL/MOTOR%20PATLATILMIS.stl).
-- `images/`: bu sayfadaki görseller.
+- `images/`: bu sayfadaki fotoğraflar ve görseller.
 
 ## Tasarım
 
